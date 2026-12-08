@@ -81,6 +81,11 @@ publication_note: "<sup>*</sup> 通讯作者"
 publication_sections:
   - title: 期刊论文
     items:
+      - title: "Fostering Learners’ Creativity in GenAI-Supported Learning: A Systematic Review of Instructional Strategies and Creative Outcomes"
+        authors: Huanhuan Wang, Yuanrong Wang, Fenghao Luo, Jiaxin He, Yuan Sui, Yujia Yang, Dong Yang, Ahmed Tlili, Xin Tang, <u>Yifan Zhang</u>, Ronghuai Huang
+        conference: Thinking Skills and Creativity, 102452, 2026
+        link_TSC: <a href="https://doi.org/10.1016/j.tsc.2026.102452">TSC</a>
+
       - title: "Examining computational thinking across disciplines in higher education classrooms: learning outcomes from student-generated artifacts"
         authors: <u>Yifan Zhang</u>, Amanda Mohammad Mirzaei, Chrystalla Mouza, Lori Pollock, and Kevin Guidry
         conference: Journal of Computing in Higher Education 38 (1), 1-37, 2026
